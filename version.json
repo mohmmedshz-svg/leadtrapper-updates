@@ -1,6 +1,6 @@
 {
-  "latest": "2.1.155",
-  "min_required": "2.0.3",
-  "download_url": "https://github.com/mohmmedshz-svg/leadtrapper-updates/releases/download/v2.1.155/LeadTrapper.Setup.2.1.155.exe",
-  "message": "LeadTrapper v2.1.155: Arabic-keyboard numbers, local Excel columns and more of the app in your language. Please update."
+  "latest": "2.1.156",
+  "min_required": "2.1.141",
+  "download_url": "https://github.com/mohmmedshz-svg/leadtrapper-updates/releases/download/v2.1.156/LeadTrapper.Setup.2.1.156.exe",
+  "message": "This version of LeadTrapper is too old. Please download and install LeadTrapper v2.1.156 to keep using the app. Your accounts and data stay as they are."
 }
